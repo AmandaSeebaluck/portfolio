@@ -6,7 +6,7 @@ Auteure : Amanda Seebaluck - UNIL, GeoInfo2 semestre d'automne 2026
 ├── content
 │   ├── apropos.md
 │   ├── portfolio.md
-│   ├── projet_geoinfo2.ipynb
+│   ├── NotebookMaitre.ipynb
 │   ├── rapport_final.md
 │   └── img
 │      └── ma_photo.png
@@ -31,13 +31,54 @@ Limite :
 Les variables topographiques sont des moyennes sur l'ensemble du territoire communal (forêts et zones non agricoles comprises), faute de parcelles agricoles géoréférencées dans les données disponibles.
 Concernant les distances : les 4 distances étant corrélées, on retient la distance à la ville la plus proche, plus informative et évitant la redondance
 
-# Données
-Groupes QGIS : source (données brutes), temp (résultats intermédiaires), input (tableau_analyse : entrée de la régression), results (results_predictions : prédictions, résidus, intervalles 95 %).
+# Sources
 
+##COMMUNES
+Nom : swissBOUNDARIES3d 
+Fournisseur : swisstopo
+URL: https://www.swisstopo.admin.ch/fr/modele-du-territoire-swissboundaries3d#swissBOUNDARIES3D---Download
+Date du téléchargement : 23.10.2026 
+Nom de la couche de données : tlm_hoheitsgebiet  
+Type : vecteur polygones 
+SCR : ESPG:2056 CH1903+/LV95 
+Rôle : variable d'entrée - délimitation du projet au canton de Vaud et délimitation des communes 
 
+##CANTON
+Nom : swissBOUNDARIES3d 
+Fournisseur : swisstopo
+URL : https://www.swisstopo.admin.ch/fr/modele-du-territoire-swissboundaries3d#swissBOUNDARIES3D---Download 
+Date du téléchargement : 23.10.2026 
+Nom de la couche de données : tlm_kantonsgebiet 
+Type : vecteur polygones
+ESPG:2056 CH1903+/LV95
+Rôle : variable d'entrée - délimitation du projet au canton de Vaud (kantonsnummer = 22)
 
+##TABLEAU SAU
+Nom : Agriculture
+Fournisseur : Etat de Vaud
+URL : https://www.vd.ch/etat-droit-finances/statistique/statistiques-par-domaine/07-agriculture-et-sylviculture/agriculture#c2069805
+Date du téléchargement : 28.10.2026
+Nom de la couche de données : SAU_exploitations
+Type : table
+Rôle : variable à expliquer avec calcul de taille_moy et classe_taille - surface en hectares et nombre d'exploitations par communes
 
-```
+##MNT
+Nom : swissALTIRegio
+Fournisseur : swisstopo
+URL : https://www.swisstopo.admin.ch/fr/modele-altimetrique-swissaltiregio#swissALTIRegio---Download
+Date du téléchargement : 30.10.2026
+Nom de la couche de données : source_pente
+Type : raster GeoTIFF
+SCR : ESPG:2056 CH1903+/LV95
+Rôle : variable explicative - altitude et pente moyenne (alt_mean et pente_mean) pour pouvoir faire des statistiques des zones par communes et les 4 distances (dist_Lausanne, dist_Yverdon, dist_Montreux, dist_Nyon)
 
-Plus d'informations concernant l'utilisation de ce répertoire sont disponibles dans l'[étape II du projet](https://gse-unil.github.io/2026_Geoinformatique_II/project/etape2/).
+##LACS
+Nom : swissTLMRegio
+Fournisseur : swisstopo 
+URL : https://www.swisstopo.admin.ch/fr/modele-du-territoire-swisstlmregio#swissTLMRegio---Download
+Date du téléchargement : 23.10.2026
+Nom de la couche de données : tlmregio_hydrography_lake
+Type : vecteur – polygones
+SCR : ESPG:2056 CH1903+/LV95
+Rôle : habillage de la carte
 
