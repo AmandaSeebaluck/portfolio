@@ -6,10 +6,11 @@ Auteure : Amanda Seebaluck - UNIL, GeoInfo2 semestre d'automne 2026
 ├── content
 │   ├── apropos.md
 │   ├── portfolio.md
+│   │   └── ChainePretraitementsProjetPerso.model3
+│   │   └── schema_ChaineDeGeotraitement
 │   ├── NotebookMaitre.ipynb
 │   ├── rapport_final.md
-│   └── img
-│      └── ma_photo.png
+
 
 # Question de recherche
 La taille des exploitations agricoles vaudoises peut-elle être prédite à partir du contexte topographique (altitude, pente) et de la proximité des centres urbains (Lausanne, Yverdon, Montreux, Nyon) ?
