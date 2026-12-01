@@ -1,15 +1,19 @@
-# README - Modèle de portfolio
+# README - Projet personnel : Taille des exploitations agricoles vaudoises
 
-Ce répertoire fournit un modèle de portfolio prêt à l’emploi pour les étudiant·e·x·s.
+# Question de recherche
+La taille des exploitations agricoles vaudoises peut-elle être prédite à partir du contexte topographique (altitude, pente) et de la proximité des centres urbains (Lausanne, Yverdon, Montreux, Nyon) ?
 
-L’objectif est simple : vous permettre de créer rapidement un site web contenant un portfolio propre, structuré et personnalisable, sans connaissances avancées en programmation. Le contenu de ce portfolio devra être personnalisé et constituera votre rendu final du projet individuel.
+H1 : La taille moyenne des exploitations diminue avec l'altitude et la pente.
+H2 : La taille augmente avec la distance à la ville la plus proche (moins de pression urbaine).
+
+
 
 ## Structure du répertoire
 ```
 ├── content
 │   ├── apropos.md
 │   ├── portfolio.md
-│   ├── project.ipynb
+│   ├── projet_geoinfo2.ipynb
 │   ├── rapport_final.md
 │   └── img
 │      └── ma_photo.png
