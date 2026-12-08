@@ -10,6 +10,8 @@ project:
   toc:
     - file: content/apropos.md
     - file: content/portfolio.md
+    - file: portfolio/README.md
+    - file: portfolio/NotebookMaitre
     - file: content/rapport_final.md
     - file: content/mon_projet.ipynb
     - file: content/Rapport_final_AS.ipynb
