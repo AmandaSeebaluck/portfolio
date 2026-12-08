@@ -13,10 +13,7 @@ project:
     - file: portfolio/README.md
     - file: portfolio/NotebookMaitre.ipynb
     - file: portfolio/Rapport_final.ipynb
-    - file: content/rapport_final.md
-    - file: content/mon_projet.ipynb
-    - file: content/Rapport_final_AS.ipynb
-    
+
 site:
   template: book-theme
   options:
