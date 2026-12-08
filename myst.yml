@@ -12,6 +12,7 @@ project:
     - file: content/portfolio.md
     - file: portfolio/README.md
     - file: portfolio/NotebookMaitre
+    - file: portfolio/Rapport_final.ipynb
     - file: content/rapport_final.md
     - file: content/mon_projet.ipynb
     - file: content/Rapport_final_AS.ipynb
