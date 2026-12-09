@@ -1,4 +1,5 @@
-# README - Projet personnel : Taille des exploitations agricoles vaudoises
+# README 
+Projet personnel : Taille des exploitations agricoles vaudoises
 Auteure : Amanda Seebaluck - UNIL, GeoInfo2 semestre d'automne 2026
 
 ## Structure du répertoire
