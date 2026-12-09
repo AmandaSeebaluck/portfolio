@@ -10,9 +10,9 @@ project:
   toc:
     - file: content/apropos.md
     - file: content/portfolio.md
-    - file: portfolio/README.md
-    - file: portfolio/NotebookMaitre.ipynb
-    - file: portfolio/Rapport_final.ipynb
+    - file: README.md
+    - file: NotebookMaitre.ipynb
+    - file: Rapport_final.ipynb
 
 site:
   template: book-theme
