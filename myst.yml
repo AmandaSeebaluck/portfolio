@@ -13,9 +13,6 @@ project:
     - file: README.md
     - file: NotebookMaitre.ipynb
     - file: Rapport_final.ipynb
-    - file: carte_resultats.png
-    - file: cartes_variables_explicatives.png
-    - file: schema_ChaineDeGeotraitement.png
 
 site:
   template: book-theme
