@@ -7,10 +7,11 @@ Auteure : Amanda Seebaluck - UNIL, GeoInfo2 semestre d'automne 2026
 ├── content
 │   ├── apropos.md
 │   ├── portfolio.md
-│   │   └── ChainePretraitementsProjetPerso.model3
-│   │   └── schema_ChaineDeGeotraitement
 │   ├── NotebookMaitre.ipynb
-│   ├── rapport_final.md
+│   ├── Rapport_final.md
+│   │── schema_ChaineDeGeotraitement.png
+│   │── Carte_resultats.png
+│   │── Carte_variables_explicatives.png
 
 
 # Question de recherche
